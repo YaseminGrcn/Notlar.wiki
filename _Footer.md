@@ -1,0 +1,1 @@
+$kullanici_adi = mysql_real_escape_string($_POST['kullanici_adi']);
